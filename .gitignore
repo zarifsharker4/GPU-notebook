@@ -1,0 +1,3 @@
+kokoro_models/
+__pycache__/
+*.tmp

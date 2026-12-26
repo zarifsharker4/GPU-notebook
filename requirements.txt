@@ -1,0 +1,9 @@
+diffusers
+transformers
+accelerate
+ftfy
+imageio
+imageio-ffmpeg
+pillow
+requests
+kokoro-onnx
